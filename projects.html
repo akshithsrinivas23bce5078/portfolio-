@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Selected engineering and AI/ML projects by Akshith Srinivas.">
+  <title>Projects — Akshith Srinivas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body data-page="projects">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="/">Akshith Srinivas</a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" data-page="home" href="/">Home</a></li>
+          <li><a class="nav-link" data-page="about" href="/about.html">About</a></li>
+          <li><a class="nav-link" data-page="experience" href="/experience.html">Experience</a></li>
+          <li><a class="nav-link" data-page="projects" href="/projects.html">Projects</a></li>
+          <li><a class="nav-link" data-page="skills" href="/skills.html">Skills</a></li>
+          <li><a class="nav-link" data-page="education" href="/education.html">Education</a></li>
+          <li><a class="nav-link" data-page="leadership" href="/leadership.html">Leadership</a></li>
+          <li><a class="nav-link" data-page="contact" href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="theme-btn" id="theme-toggle" type="button" aria-label="Switch color theme">Dark</button>
+        <a class="resume-nav-link" href="/api/resume/view" target="_blank" rel="noopener noreferrer">Resume</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="page-kicker">Engineering Builds</span>
+        <h1 class="page-title">Projects</h1>
+        <p class="page-lead">
+          Filterable through the FastAPI backend by category or keyword, with SQLite-backed project appreciation counters.
+        </p>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="toolbar">
+        <div class="filter-tabs" role="group" aria-label="Filter projects">
+          <button class="tab-btn active" type="button" data-category="all">All</button>
+          <button class="tab-btn" type="button" data-category="ai-ml">AI / ML &amp; RAG</button>
+          <button class="tab-btn" type="button" data-category="fullstack">Full-Stack &amp; HCI</button>
+          <button class="tab-btn" type="button" data-category="embedded">Embedded</button>
+        </div>
+
+        <label class="sr-only" for="project-search">Search projects</label>
+        <input class="search-input" id="project-search" type="search" placeholder="Search title or tech...">
+      </div>
+
+      <p class="muted-note" id="projects-status" style="margin-bottom: 18px;"></p>
+      <div class="projects-stack" id="projects-container">
+        <p class="muted-note">Loading projects...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year">2026</span> Akshith Srinivas &middot; FastAPI + SQLite Portfolio</p>
+      <div class="footer-meta">
+        <span id="footer-view-count"></span>
+        <a href="/docs" target="_blank" rel="noopener noreferrer">API Docs</a>
+        <a href="/contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/projects.js"></script>
+</body>
+</html>

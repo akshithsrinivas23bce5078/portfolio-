@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Akshith Srinivas — Computer Science undergraduate at VIT Chennai working on document intelligence, applied ML, and FastAPI systems.">
+  <title>Akshith Srinivas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="/">Akshith Srinivas</a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" data-page="home" href="/">Home</a></li>
+          <li><a class="nav-link" data-page="about" href="/about.html">About</a></li>
+          <li><a class="nav-link" data-page="experience" href="/experience.html">Experience</a></li>
+          <li><a class="nav-link" data-page="projects" href="/projects.html">Projects</a></li>
+          <li><a class="nav-link" data-page="skills" href="/skills.html">Skills</a></li>
+          <li><a class="nav-link" data-page="education" href="/education.html">Education</a></li>
+          <li><a class="nav-link" data-page="leadership" href="/leadership.html">Leadership</a></li>
+          <li><a class="nav-link" data-page="contact" href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="theme-btn" id="theme-toggle" type="button" aria-label="Switch color theme">Dark</button>
+        <a class="resume-nav-link" href="/api/resume/view" target="_blank" rel="noopener noreferrer">Resume</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="editorial-hero">
+      <div class="container hero-layout">
+        <div>
+          <p class="hero-meta-line">Chennai, Tamil Nadu &middot; B.Tech CSE, VIT Chennai (2027)</p>
+          <h1 class="hero-heading" id="hero-headline">
+            Computer Science undergraduate working on document intelligence, applied machine learning, and FastAPI + React systems.
+          </h1>
+          <p class="hero-intro" id="hero-summary">
+            Computer Science undergraduate at VIT Chennai (2027; 8.08/10 CGPA) with internship experience in Python automation, document processing using OCR and machine learning.
+          </p>
+
+          <div class="button-row">
+            <a class="btn btn-primary" href="/projects.html">Explore Projects</a>
+            <a class="btn btn-secondary" href="/api/resume/view" target="_blank" rel="noopener noreferrer">View Resume PDF</a>
+            <a class="btn btn-secondary" href="/api/resume/download">Download Resume</a>
+            <button class="btn btn-text" id="home-copy-email" type="button">Copy Email</button>
+          </div>
+
+          <nav class="inline-links" id="hero-profile-links" aria-label="External profiles"></nav>
+        </div>
+
+        <figure class="portrait-card">
+          <img class="portrait-img" src="/api/profile/photo" alt="Akshith Srinivas" loading="eager">
+          <figcaption class="portrait-caption">
+            <strong>Akshith Srinivas</strong>
+            VIT Chennai &middot; CSE '27
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="container home-grid">
+      <div>
+        <div class="section-heading-row">
+          <h2>Recent Internships</h2>
+          <a class="text-link" href="/experience.html">Full experience &rarr;</a>
+        </div>
+        <div class="sheet compact-list" id="home-experience-preview">
+          <p class="muted-note">Loading internship history...</p>
+        </div>
+
+        <div class="section-heading-row" style="margin-top: 32px;">
+          <h2>Selected Work</h2>
+          <a class="text-link" href="/projects.html">All 4 projects &rarr;</a>
+        </div>
+        <div class="sheet compact-list" id="home-projects-preview">
+          <p class="muted-note">Loading projects...</p>
+        </div>
+      </div>
+
+      <aside class="sidebar-stack">
+        <section class="sheet">
+          <div class="section-heading-row">
+            <h2>At a Glance</h2>
+          </div>
+          <ul class="facts-list" id="home-live-stats">
+            <li><span class="fact-key">Loading stats...</span></li>
+          </ul>
+        </section>
+
+        <section class="sheet">
+          <div class="section-heading-row">
+            <h2>Explore Pages</h2>
+          </div>
+          <ul class="facts-list">
+            <li><a class="text-link" href="/about.html">About &amp; Coursework</a><span class="fact-val">/about.html</span></li>
+            <li><a class="text-link" href="/skills.html">Interactive Skill Matrix</a><span class="fact-val">/skills.html</span></li>
+            <li><a class="text-link" href="/education.html">Education &amp; Credentials</a><span class="fact-val">/education.html</span></li>
+            <li><a class="text-link" href="/leadership.html">Leadership &amp; Visitor Notes</a><span class="fact-val">/leadership.html</span></li>
+            <li><a class="text-link" href="/contact.html">Contact &amp; Message Inbox</a><span class="fact-val">/contact.html</span></li>
+          </ul>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year">2026</span> Akshith Srinivas &middot; FastAPI + SQLite Portfolio</p>
+      <div class="footer-meta">
+        <span id="footer-view-count"></span>
+        <a href="/docs" target="_blank" rel="noopener noreferrer">API Docs</a>
+        <a href="/contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic record, credentials, and resume preview for Akshith Srinivas.">
+  <title>Education — Akshith Srinivas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body data-page="education">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="/">Akshith Srinivas</a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" data-page="home" href="/">Home</a></li>
+          <li><a class="nav-link" data-page="about" href="/about.html">About</a></li>
+          <li><a class="nav-link" data-page="experience" href="/experience.html">Experience</a></li>
+          <li><a class="nav-link" data-page="projects" href="/projects.html">Projects</a></li>
+          <li><a class="nav-link" data-page="skills" href="/skills.html">Skills</a></li>
+          <li><a class="nav-link" data-page="education" href="/education.html">Education</a></li>
+          <li><a class="nav-link" data-page="leadership" href="/leadership.html">Leadership</a></li>
+          <li><a class="nav-link" data-page="contact" href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="theme-btn" id="theme-toggle" type="button" aria-label="Switch color theme">Dark</button>
+        <a class="resume-nav-link" href="/api/resume/view" target="_blank" rel="noopener noreferrer">Resume</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="page-kicker">Academic Record &amp; Resume</span>
+        <h1 class="page-title">Education &amp; Credentials</h1>
+        <p class="page-lead">
+          Degree details, secondary school results, technical credentials, and tracked resume PDF access.
+        </p>
+      </div>
+    </section>
+
+    <section class="container">
+      <table class="ledger-table">
+        <thead>
+          <tr>
+            <th>Qualification</th>
+            <th>Institution</th>
+            <th>Year</th>
+            <th>Result</th>
+          </tr>
+        </thead>
+        <tbody id="education-tbody">
+          <tr><td colspan="4" class="muted-note">Loading education records...</td></tr>
+        </tbody>
+      </table>
+
+      <div class="two-col">
+        <section class="sheet">
+          <div class="section-heading-row">
+            <h2>Credentials</h2>
+          </div>
+          <div class="compact-list" id="credentials-list">
+            <p class="muted-note">Loading credentials...</p>
+          </div>
+        </section>
+
+        <section class="sheet">
+          <div class="section-heading-row">
+            <h2>Resume PDF</h2>
+          </div>
+          <p class="muted-note" style="margin-bottom: 14px;">
+            Preview or download the original resume served through the FastAPI backend with live SQLite view &amp; download counters.
+          </p>
+          <p class="item-meta" id="resume-stats-label" style="margin-bottom: 18px;">Loading resume stats...</p>
+          <div class="button-row" style="margin-bottom: 0;">
+            <button class="btn btn-primary" id="toggle-resume-preview" type="button">Preview Resume Inline</button>
+            <a class="btn btn-secondary" id="download-resume-link" href="/api/resume/download">Download PDF</a>
+          </div>
+        </section>
+      </div>
+
+      <div class="pdf-viewer-wrap" id="resume-viewer-wrap" hidden>
+        <iframe class="pdf-frame" id="resume-pdf-frame" title="Akshith Srinivas Resume PDF"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year">2026</span> Akshith Srinivas &middot; FastAPI + SQLite Portfolio</p>
+      <div class="footer-meta">
+        <span id="footer-view-count"></span>
+        <a href="/docs" target="_blank" rel="noopener noreferrer">API Docs</a>
+        <a href="/contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/education.js"></script>
+</body>
+</html>
